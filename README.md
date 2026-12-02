@@ -1,7 +1,6 @@
-<p align= "center"> <img src="https://github.com/si4ngotthat/si4ngotthat/blob/a2b51af9d2a673f5a3e23dfc6c325ce4f3e9c01f/Untitled45_20261108102001.png"width="550"> </p>
-<p align= "center"> <img src="https://github.com/si4ngotthat/si4ngotthat/blob/9548f28f8b3a55a8dfa90dc255523cd59c2bc03e/Untitled47_20261107232859.png"width="550"> </p>
-<p align= "center"> <img src="https://github.com/si4ngotthat/si4ngotthat/blob/a2b51af9d2a673f5a3e23dfc6c325ce4f3e9c01f/Untitled49_20261107232441.png"width="550"> </p>
-<p align= "center"> <img src="https://github.com/si4ngotthat/si4ngotthat/blob/9548f28f8b3a55a8dfa90dc255523cd59c2bc03e/Untitled47_20261107232841.png"width="550"> </p>
+
+<p align= "center"> <img src="https://github.com/si4ngotthat/si4ngotthat/blob/3f8345aa26292256b9f6e0aae702041a6fab6822/Untitled95_20261202211939.png"width="550"> </p>
+
 
 
 <p align= "center">⭑ sian ˘ sin ˘ yiㅤ.ㅤthey / them ᛝ </p>
