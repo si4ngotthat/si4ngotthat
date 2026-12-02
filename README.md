@@ -4,4 +4,4 @@
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=si4ngotthat&color=8a0202&style=flat-square&label=(˶ ҂ ㅅ · ˶)&base=253&abbreviated=true&center=true"/> </p>
+  <img src="https://komarev.com/ghpvc/?username=si4ngotthat&color=8a0202&style=flat-square&label=(˶ ҂ ㅅ ·˶)&base=253&abbreviated=true&center=true"/> </p>
