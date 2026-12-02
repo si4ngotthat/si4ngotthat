@@ -3,4 +3,4 @@
 
 
 
-![bums](https://komarev.com/ghpvc/?username=si4ngotthat&color=8a0202)
+<p align="center"> ![](https://komarev.com/ghpvc/?username=si4ngotthat&color=8a0202&style=flat-square&label=bums) </p>
