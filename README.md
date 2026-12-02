@@ -3,4 +3,4 @@
 
 
 
-![](https://komarev.com/ghpvc/?username=si4ngotthat&color=8a0202&style=flat-square&label=bums&base=253&abbreviated=true) 
+![](https://komarev.com/ghpvc/?username=si4ngotthat&color=8a0202&style=flat-square&label=bums&base=253&abbreviated=true&center=true) 
