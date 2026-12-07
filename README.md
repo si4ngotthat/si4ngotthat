@@ -16,11 +16,12 @@
 <br>
 
 
-$\color{#b70000}{\textsf{C+H and int heavily encouraged unless}}$
+$\color{#b70000}{\textsf{c+h and int heavily encouraged unless}}$
 $\color{#b70000}{\textsf{I have afk/dni/wnr/in my name,}}$
 $\color{#b70000}{\textsf{I'm most likely busy and won't respond}}$
 
-$\color{#b70000}{\textsf{Please respect my pronouns and my personal space}}$
+$\color{#b70000}{\textsf{Please respect my pronouns and}}$
+$\color{#b70000}{\textsf{my personal space}}$
 
 $\color{#b70000}{\textsf{I'm mostly always with my closest friends and won't accept friend requests/invites}}$
 
