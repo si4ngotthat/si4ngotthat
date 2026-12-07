@@ -14,18 +14,11 @@
   <summary style="text-align: center; color: #8a0202; font-weight: bold;">
     Ponytown info!
   </summary>
-
   <div style="text-align: center; color: #8a0202
-    <p> 
-    
-C+H and int heavily encouraged unless I have afk/s.afk/dni/dniup/wnr/lateresp in my name, I'm most likely busy and won't like to be disturbed
-
-Please respect my pronouns and my personal space 
-
+    <p> C+H and int heavily encouraged unless I have afk/s.afk/dni/dniup/wnr/lateresp in my name, I'm most likely busy and won't like to be disturbed
+    Please respect my pronouns and my personal space 
 I'm mostly always with my closest friends and won't accept friend requests/invites
-
 I also block freely if someone is being weird or just not to my liking, please dont take it seriously
-
 When iwc/iwec its better if you just don't sit with me, but idm just more preferred </p>
   </div>
 </details>
