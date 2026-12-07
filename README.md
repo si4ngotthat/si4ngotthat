@@ -6,19 +6,29 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=si4ngotthat&color=8a0202&style=flat-square&label=ㅤ🦴ㅤ&base=253&abbreviated=true&center=true"/> </p>
 
-<details> <summary>PT info!</summary>
- 
-</details>
+
+
+<div align="center">
 
 <details>
-  <summary style="text-align: center; color: #8a0202; font-weight: bold;">
-    Ponytown info!
-  </summary>
-  <div style="text-align: center; color: #8a0202
-    <p> C+H and int heavily encouraged unless I have afk/s.afk/dni/dniup/wnr/lateresp in my name, I'm most likely busy and won't like to be disturbed
-    Please respect my pronouns and my personal space 
+<summary><b>Ponytown Info!</b></summary>
+
+<br>
+
+$${\color{#8a0202}This \space text \space is \space centered \space and \space green.}$$
+
+C+H and int heavily encouraged unless I have afk/s.afk/dni/dniup/wnr/lateresp in my name, I'm most likely busy and won't like to be disturbed
+
+Please respect my pronouns and my personal space
+
 I'm mostly always with my closest friends and won't accept friend requests/invites
+
 I also block freely if someone is being weird or just not to my liking, please dont take it seriously
-When iwc/iwec its better if you just don't sit with me, but idm just more preferred </p>
-  </div>
+
+When iwc/iwec its better if you just don't sit with me, but idm just more preferred
+
 </details>
+
+</div>
+
+
