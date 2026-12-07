@@ -16,7 +16,7 @@
 <br>
 
 
-${\color{#b70000}{\font{default}C+H \space and \space int \space heavily \space encouraged \space unless \space I \space have \space afk/dni/dniup/wnr/iwc \space in \space my \space name}$
+${\color{#b70000}{\font{default}C+H \space and \space int \space heavily \space encouraged \space unless \space I \space have \space afk/dni/dniup/wnr/iwc \space in \space my \space name}}$
 
 ${\color{#b70000}I'm \space most \space likely \space busy \space and \space won't \space like \space to \space be \space disturbed}$
 
