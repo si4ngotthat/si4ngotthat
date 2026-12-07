@@ -11,7 +11,7 @@
 <div align="center">
 
 <details>
-<summary>$\color{#8a0202}{\textsf{Ponytown Info!}}$</summary>
+<summary><b>$\color{#8a0202}{\textsf{Ponytown Info!}}$</b></summary>
 
 <br>
 
@@ -21,7 +21,7 @@ $\color{#8a0202}{\textsf{I have afk/dni/wnr/etc. in my name,}}$
 $\color{#8a0202}{\textsf{I'm most likely busy and won't respond}}$
 
 $\color{#8a0202}{\textsf{Please respect my pronouns and}}$
-$\color{#b70000}{\textsf{my personal space}}$
+$\color{#8a0202}{\textsf{my personal space}}$
 
 $\color{#8a0202}{\textsf{I'm mostly always with my closest friends}}$
 $\color{#8a0202}{\textsf{and I don't accept friend requests/invites}}$
