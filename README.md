@@ -16,18 +16,18 @@
 <br>
 
 
-$\color{#b70000}{\textsf{C+H and int heavily encouraged unless I have afk/s.afk/dni/dniup/wnr/lateresp in my name, I'm most likely busy and won't like to be disturbed}}$
+$\color{#b70000}{\textsf{C+H and int heavily encouraged unless I have afk/dni/wnr/in my name, I'm most likely busy and won't like to be disturbed}}$
+$\color{#b70000}{\textsf{I'm most likely busy and won't like to be disturbed}}$
 
-${\color{#b70000}I'm \space most \space likely \space busy \space and \space won't \space like \space to \space be \space disturbed}$
+$\color{#b70000}{\textsf{Please respect my pronouns and my personal space}}$
 
-${\color{#b70000}Please \space respect \space my \space pronouns \space and \space my \space personal \space space}$
+$\color{#b70000}{\textsf{I'm mostly always with my closest friends and won't accept friend requests/invites}}$
 
-${\color{#b70000}I'm \space mostly \space always \space with \space my \space closest \space friends \space and \space won't \space accept \space friend \space requests/invites}$
+$\color{#b70000}{\textsf{I also block freely if someone is just not to my liking}}$
+$\color{#b70000}{\textsf{please dont take it seriously}}$
 
-${\color{#b70000}I \space also \space block \space freely \space if \space someone \space is \space being \space weird \space or \space just \space not \space to \space my \space liking, \space please \space don't \space take \space it \space seriously}$
-
-${\color{#b70000}When \space iwc/iwec \space its \space better \space if \space you \space just \space don't \space sit \space with \space me, \space but \space idm \space just \space more \space preferred}$
-
+$\color{#b70000}{\textsf{
+When iwc/iwec its better if you just don't sit with me, but idm just more preferred}}$
 </details>
 
 </div>
