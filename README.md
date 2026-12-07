@@ -11,5 +11,5 @@
 • Please respect my pronouns and my personal space 
 • I'm mostly always with my closest friends and won't accept friend requests/invites
 • I also block freely if someone is being weird or just not to my liking, please dont take it seriously
-• When iwc/iwec its better if you just don't sit with me, but idm just more preferred 
-</details> </p>
+• When iwc/iwec its better if you just don't sit with me, but idm just more preferred </p>
+</details>
