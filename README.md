@@ -11,7 +11,7 @@
 <div align="center">
 
 <details>
-<summary><b>$\color{#8a0202}{\textsf{Ponytown Info!}}$</b></summary>
+<summary>$\color{#8a0202}{\textsf{Ponytown Info!}}$</summary>
 
 <br>
 
