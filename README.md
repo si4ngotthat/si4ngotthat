@@ -16,7 +16,7 @@
 <br>
 
 
-$${\color{#8a0202}C+H \space and \space int \space heavily \space encouraged \space unless \space I \space have \space afk/dni/dniup/wnr/iwc \space in \space my \space name}$$
+{\color{#8a0202}C+H \space and \space int \space heavily \space encouraged \space unless \space I \space have \space afk/dni/dniup/wnr/iwc \space in \space my \space name}
 C+H and int heavily encouraged unless I have afk/s.afk/dni/dniup/wnr/lateresp in my name, I'm most likely busy and won't like to be disturbed
 
 Please respect my pronouns and my personal space
