@@ -16,7 +16,8 @@
 <br>
 
 
-$\color{#b70000}{\textsf{C+H and int heavily encouraged unless I have afk/dni/wnr/in my name, I'm most likely busy and won't like to be disturbed}}$
+$\color{#b70000}{\textsf{C+H and int heavily encouraged unless}}$
+$\color{#b70000}{\textsf{I have afk/dni/wnr/in my name,}}$
 $\color{#b70000}{\textsf{I'm most likely busy and won't like to be disturbed}}$
 
 $\color{#b70000}{\textsf{Please respect my pronouns and my personal space}}$
