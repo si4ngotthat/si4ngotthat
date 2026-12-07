@@ -6,8 +6,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=si4ngotthat&color=8a0202&style=flat-square&label=ㅤ🦴ㅤ&base=253&abbreviated=true&center=true"/> </p>
 
-<p align="center"> <details>
-<summary>-PT info!</summary>
+<details> <p align="center"> <summary>-PT info!</summary>
 • C+H and int heavily encouraged unless I have afk/s.afk/dni/dniup/wnr/lateresp in my name, I'm most likely busy and won't like to be disturbed
 • Please respect my pronouns and my personal space 
 • I'm mostly always with my closest friends and won't accept friend requests/invites
