@@ -26,8 +26,8 @@ $\color{#b70000}{\textsf{my personal space}}$
 $\color{#b70000}{\textsf{I'm mostly always with my closest friends}}$
 $\color{#b70000}{\textsf{and I don't accept friend requests/invites}}$
 
-$\color{#b70000}{\textsf{I also block freely if someone is just not to my liking}}$
-$\color{#b70000}{\textsf{please dont take it seriously}}$
+$\color{#b70000}{\textsf{I also block freely if someone is just not}}$
+$\color{#b70000}{\textsf{to my liking, please dont take it seriously}}$
 
 $\color{#b70000}{\textsf{
 When iwc/iwec its better if you just don't sit with me, but idm just more preferred}}$
