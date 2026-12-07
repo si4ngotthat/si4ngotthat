@@ -16,7 +16,7 @@
 <br>
 
 
-$\color{#b70000}{\textsf{c+h and int heavily encouraged unless}}$
+$\color{#b70000}{\textsf{C+h and int heavily encouraged unless}}$
 $\color{#b70000}{\textsf{I have afk/dni/wnr/etc. in my name,}}$
 $\color{#b70000}{\textsf{I'm most likely busy and won't respond}}$
 
@@ -30,7 +30,8 @@ $\color{#b70000}{\textsf{I also block freely if someone is just not}}$
 $\color{#b70000}{\textsf{to my liking, please dont take it seriously}}$
 
 $\color{#b70000}{\textsf{
-When iwc/iwec its better if you just don't sit with me, but idm just more preferred}}$
+When iwc/iwec its better if you just don't sit}}$
+$\color{#b70000}{\textsf{with me, but idm just more preferred}}$
 </details>
 
 </div>
