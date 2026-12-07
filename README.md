@@ -5,3 +5,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=si4ngotthat&color=8a0202&style=flat-square&label=ㅤ🦴ㅤ&base=253&abbreviated=true&center=true"/> </p>
+<details>
+  <summary>PT info!$\color{##8a0202}{\text{PT info!}}$</summary>
+  
+  
+</details>
