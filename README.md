@@ -17,13 +17,14 @@
 
 
 $\color{#b70000}{\textsf{c+h and int heavily encouraged unless}}$
-$\color{#b70000}{\textsf{I have afk/dni/wnr/in my name,}}$
+$\color{#b70000}{\textsf{I have afk/dni/wnr/etc. in my name,}}$
 $\color{#b70000}{\textsf{I'm most likely busy and won't respond}}$
 
 $\color{#b70000}{\textsf{Please respect my pronouns and}}$
 $\color{#b70000}{\textsf{my personal space}}$
 
-$\color{#b70000}{\textsf{I'm mostly always with my closest friends and won't accept friend requests/invites}}$
+$\color{#b70000}{\textsf{I'm mostly always with my closest friends}$
+$\color{#b70000}{\textsf{and I don't accept friend requests/invites}}}$
 
 $\color{#b70000}{\textsf{I also block freely if someone is just not to my liking}}$
 $\color{#b70000}{\textsf{please dont take it seriously}}$
